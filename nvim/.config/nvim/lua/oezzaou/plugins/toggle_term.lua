@@ -20,7 +20,7 @@ return {
 		config = function()
 			require("toggleterm").setup({
 				size = 15, -- Default size of terminal
-				open_mapping = [[<C-c>]], -- Default key mapping for float term
+				open_mapping = [[<C-Left>]], -- Default key mapping for float term
 				direction = "float", -- Default terminal direction
 				insert_mappings = true,
 				float_opts = {
