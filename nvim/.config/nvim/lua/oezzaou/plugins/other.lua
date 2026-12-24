@@ -5,7 +5,7 @@
 --  ⢀⠔⠉⠀⠊⠿⠿⣿⠂⠠⠢⣤⠤⣤⣼⣿⣶⣶⣤⣝⣻⣷⣦⣍⡻⣿⣿⣿⣿⡀
 --  ⢾⣾⣆⣤⣤⣄⡀⠀⠀⠀⠀⠀⠀⠀⠉⢻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇
 --  ⠀⠈⢋⢹⠋⠉⠙⢦⠀⠀⠀⠀⠀⠀⢀⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇       Created: 2026/01/21 00:19:05 by oezzaou
---  ⠀⠀⠀⠑⠀⠀⠀⠈⡇⠀⠀⠀⠀⣠⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠇       Updated: 2026/02/08 17:50:24 by oezzaou
+--  ⠀⠀⠀⠑⠀⠀⠀⠈⡇⠀⠀⠀⠀⣠⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠇       Updated: 2026/12/05 14:04:29 by oezzaou
 --  ⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⢀⣾⣿⣿⠿⠟⠛⠋⠛⢿⣿⣿⠻⣿⣿⣿⣿⡿⠀
 --  ⠀⠀⠀⠀⠀⠀⠀⢀⠇⠀⢠⣿⣟⣭⣤⣶⣦⣄⡀⠀⠀⠈⠻⠀⠘⣿⣿⣿⠇⠀
 --  ⠀⠀⠀⠀⠀⠱⠤⠊⠀⢀⣿⡿⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⠀⠘⣿⠏⠀⠀                             𓆩♕𓆪
@@ -14,22 +14,22 @@
 
 -- ===[ other plugins ]========================================================
 return {
-  {
-    -- ===[ nvim-aupairs ]===
-    "karb94/neoscroll.nvim",
-    event = "WinScrolled",
-    opts = {
-      -- Hides the cursor during scrolling to achieve the desired effect
-      hide_cursor = true,
-      check_ts = true,              -- Use Treesitter for context-aware scrolling
-      stop_eof = true,              -- Stops scrolling at the end of the file
-      cursor_scrolls_alone = false, -- Prevents the cursor from moving independently
-      easing_function = "sine",     -- Smooth sine-wave animation for constant movement
-    },
-    config = function(_, opts)
-      require("neoscroll").setup(opts)
-    end,
-  },
+  -- {
+  --   -- ===[ nvim-aupairs ]===
+  --   "karb94/neoscroll.nvim",
+  --   event = "WinScrolled",
+  --   opts = {
+  --     -- Hides the cursor during scrolling to achieve the desired effect
+  --     hide_cursor = true,
+  --     check_ts = true,              -- Use Treesitter for context-aware scrolling
+  --     stop_eof = true,              -- Stops scrolling at the end of the file
+  --     cursor_scrolls_alone = false, -- Prevents the cursor from moving independently
+  --     easing_function = "sine",     -- Smooth sine-wave animation for constant movement
+  --   },
+  --   config = function(_, opts)
+  --     require("neoscroll").setup(opts)
+  --   end,
+  -- },
   {
     -- ===[ nvim-aupairs ]===
     "windwp/nvim-autopairs",
